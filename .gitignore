@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.user
+*.aps
+
+# Build outputs
+x64/
+DataPersistence/
+
+# Runtime data (애플리케이션 실행 시 생성)
+data/
+
+# OS
+Thumbs.db
+.DS_Store

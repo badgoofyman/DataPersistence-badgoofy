@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DataPersistence.vcxproj" Id="d8a2a923-1c79-4ebb-916d-e2ebd501c585" />
+</Solution>
